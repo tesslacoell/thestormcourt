@@ -3102,6 +3102,25 @@ In 2021 she joined the Young Warriors, to be among people her own age. Tess adop
     relPos: { dx: 40, dy: -85 }
   },
   {
+    id: `liza`,
+    name: `Liza`,
+    aliases: `None recorded`,
+    faction: `storm-court`,
+    role: `Kayleigh's Younger Sister`,
+    lineage: `Daughter of Aros Avalan and Souma, Lord of Dreams`,
+    status: `Active`,
+    signature: `Desire Answered — Never Unwished`,
+    geasTag: `Nothing Without Desire Freely Given`,
+    profile: `Liza is Kayleigh's younger sister by a few weeks, born to Aros Avalan — once Queen Tara's handmaiden and Kayleigh's own nursemaid — by Souma, the Lord of Dreams. She grew up in the inner rooms of the Storm Court household, in the care of the woman who had raised her sister before her.`,
+    powers: [
+      `<strong>Desire, Answered:</strong> Her gift answers desire, and only desire. Nothing in her power stirs unless it is wanted — and where it is wanted, it does not fail. There is no middle ground in it: unwished, she can do nothing at all; wished for, what she does is certain.`
+    ],
+    geas: `Nothing without desire freely given.`,
+    family: [`aros-avalan`, `souma`, `kayleigh`, `amber-mimura`],
+    hidden: ``,
+    relPos: { dx: 10, dy: 20 }
+  },
+  {
     id: `kalica`,
     name: `Kalica ("Kali")`,
     aliases: `Kali`,
@@ -5010,6 +5029,11 @@ const LOOM_LINKS = [
   { source: `kayleigh`, target: `rei`, type: `family`, label: `Godmother` },
   { source: `kayleigh`, target: `bangs`, type: `family`, label: `Godmother` },
   { source: `kayleigh`, target: `amber-mimura`, type: `family`, label: `Sisters of the Dream` },
+  { source: `souma`, target: `amber-mimura`, type: `family`, label: `Sire → Daughter` },
+  { source: `souma`, target: `liza`, type: `family`, label: `Sire → Daughter` },
+  { source: `aros-avalan`, target: `liza`, type: `family`, label: `Mother → Daughter` },
+  { source: `kayleigh`, target: `liza`, type: `family`, label: `Sisters of the Dream` },
+  { source: `amber-mimura`, target: `liza`, type: `family`, label: `Sisters of the Dream` },
   { source: `calynn`, target: `elowyn-silverleaf`, type: `family`, label: `Lovers` },
   { source: `alyriel-silverpine`, target: `lothial-aldethenderra`, type: `allegiance`, label: `Fellow Exiles · Associates` }
 ,
