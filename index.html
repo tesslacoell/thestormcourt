@@ -5528,6 +5528,10 @@ function renderInspector() {
     <div class="dossier-section">
       <h3 class="dossier-section-title">${PORTRAITS[ch.id].img2label || `Alternate Form`}</h3>
       <img src="${PORTRAITS[ch.id].img2}" alt="${ch.name}" style="width:100%;border-radius:10px;display:block;">
+    </div>` : ``) + (PORTRAITS[ch.id].img3 ? `
+    <div class="dossier-section">
+      <h3 class="dossier-section-title">${PORTRAITS[ch.id].img3label || `Gallery`}</h3>
+      <img src="${PORTRAITS[ch.id].img3}" alt="${ch.name} — ${PORTRAITS[ch.id].img3label || `Gallery`}" style="width:100%;border-radius:10px;display:block;">
     </div>` : ``)
     : ``;
 
